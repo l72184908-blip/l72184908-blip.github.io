@@ -76,6 +76,8 @@
     @media(max-width:480px){.wrap{width:calc(100% - 20px)}}
 
     .brain{width:88px;height:88px;margin-bottom:28px;color:var(--ink)}
+    .black .brain{color:#fff}
+    .btn.dark{background:#242426;color:#fff;border:1px solid #4a4c50}
     .brain svg{width:100%;height:100%;display:block}
     .stack{flex-direction:column;align-items:flex-start}
     .btn svg{width:18px;height:18px;margin-right:8px;flex:none}
@@ -120,7 +122,7 @@
 
 
     <section class="section" aria-labelledby="cortex-heading">
-      <article class="card">
+      <article class="card black">
         <div class="brain" aria-hidden="true">
           <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
             <path d="M50 10 C39 3 23 10 25 24 C13 28 12 46 22 53 C14 65 23 81 35 79 C41 89 50 88 50 79 Z" fill="currentColor" stroke="none"/>
@@ -134,10 +136,10 @@
         </div>
         <p class="eyebrow">Offline AI</p>
         <h2 id="cortex-heading">Cortex</h2>
-        <p class="muted" style="margin-top:18px">An offline AI app that runs on your phone.</p>
+        <p class="muted" style="color:#c7c9cd;margin-top:18px">An offline AI app that runs on your phone.</p>
         <div class="actions stack">
-          <a class="btn" href="https://l72184908-blip.github.io/Cortex.apk">Download app</a>
-          <a class="btn ghost" href="https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/main/gemma-4-E2B-it.litertlm?download=true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 21 7v10l-9 5-9-5V7l9-5z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>Download Model</a>
+          <a class="btn light" href="https://l72184908-blip.github.io/Cortex.apk">Download app</a>
+          <a class="btn dark" href="https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/main/gemma-4-E2B-it.litertlm?download=true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 21 7v10l-9 5-9-5V7l9-5z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>Download Model</a>
         </div>
       </article>
     </section>
