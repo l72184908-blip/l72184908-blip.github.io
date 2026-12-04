@@ -1,0 +1,28 @@
+name: Add Cortex APK
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: APK download URL
+        required: true
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify Cortex.apk
+        env:
+          APK_URL: ${{ inputs.url }}
+        run: |
+          curl -fL "$APK_URL" -o Cortex.apk
+          echo "0e869cbeb6b2f876b166d26a24fc8ef6c845e6bdb3cd2d704bd5d8ecdcd6d3e0  Cortex.apk" | sha256sum -c -
+          ls -l Cortex.apk
+      - name: Commit Cortex.apk
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Cortex.apk
+          git commit -m "Add Cortex app APK"
+          git push
